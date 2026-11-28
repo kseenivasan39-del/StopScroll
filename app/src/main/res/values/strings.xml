@@ -1,0 +1,150 @@
+<resources>
+    <string name="app_name">StopScroll</string>
+    <string name="tagline">Break the loop. Reclaim your time.</string>
+    <string name="device_admin_description">Prevents impulsive uninstallation of StopScroll during intense doom-scrolling urges.</string>
+    <string name="accessibility_service_description">StopScroll uses this service to detect when you open monitored distracting apps and show your configured pause screen, helping you break compulsive scrolling loops. StopScroll never reads keystrokes, personal messages, or screen contents.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_focus">Focus</string>
+    <string name="nav_insights">Insights</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Good Morning</string>
+    <string name="greeting_afternoon">Good Afternoon</string>
+    <string name="greeting_evening">Good Evening</string>
+    <string name="greeting_night">Time to Unwind</string>
+    <string name="reclaim_focus_title">Reclaim Your Focus</string>
+
+    <!-- Home Dashboard -->
+    <string name="monitored_social_usage">MONITORED SOCIAL USAGE</string>
+    <string name="target_label">Target: %1$dm</string>
+    <string name="remaining_today">%1$s remaining today</string>
+    <string name="metric_app_opens">App Opens</string>
+    <string name="metric_time_saved">Time Saved</string>
+    <string name="metric_interventions">Interventions</string>
+    <string name="metric_focus_streak">Focus Streak</string>
+    <string name="days_unit">%1$d Days</string>
+    <string name="btn_start_focus">Start Deep Focus</string>
+    <string name="btn_focus_in_progress">Focus Session In Progress</string>
+    <string name="monitored_apps_title">Monitored Apps</string>
+    <string name="manage_label">Manage</string>
+    <string name="no_apps_selected">No distracting apps selected yet.</string>
+    <string name="select_apps_button">Select Apps to Monitor</string>
+    <string name="daily_limit_format">Daily limit: %1$dm</string>
+
+    <!-- Intervention Screen -->
+    <string name="intervention_pause_title">Pause for a moment.</string>
+    <string name="intervention_purpose_question">Did you open %1$s with a purpose?</string>
+    <string name="stat_today_usage">Today\'s Usage</string>
+    <string name="stat_daily_limit">Daily Limit</string>
+    <string name="action_take_me_back">Take me back</string>
+    <string name="action_start_focus_session">Start a Focus Session</string>
+    <string name="action_intentional_countdown">I came here intentionally (%1$d)</string>
+    <string name="action_intentional_ready">I came here intentionally</string>
+
+    <!-- Apps Screen -->
+    <string name="apps_screen_title">App Management</string>
+    <string name="apps_screen_subtitle">Set daily limits and monitor apps prone to infinite scrolling.</string>
+    <string name="search_apps_hint">Search installed applications…</string>
+    <string name="filter_monitored_only">Show Monitored Only</string>
+    <string name="edit_label">Edit</string>
+    <string name="dialog_set_limit_title">Set Daily Limit: %1$s</string>
+    <string name="minutes_per_day">%1$d minutes per day</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Focus Screen -->
+    <string name="focus_screen_title">Deep Focus Timer</string>
+    <string name="focus_screen_subtitle">Intentional sessions with monitored apps silenced.</string>
+    <string name="session_active">SESSION ACTIVE</string>
+    <string name="ready_to_focus">READY TO FOCUS</string>
+    <string name="btn_end_focus">End Focus Session</string>
+    <string name="btn_begin_focus">Begin Focus Session</string>
+    <string name="mindful_break_card_title">Take a Mindful Break</string>
+    <string name="mindful_break_card_subtitle">2-min guided breathing &amp; mental reset</string>
+    <string name="focus_history_title">Focus History</string>
+    <string name="focus_total_format">Total: %1$dm</string>
+    <string name="no_focus_sessions">No focus sessions recorded yet. Start your first session above!</string>
+    <string name="dialog_end_focus_title">End session early?</string>
+    <string name="dialog_end_focus_msg">Ending this focus session early will save partial progress.</string>
+    <string name="btn_keep_focusing">Keep Focusing</string>
+
+    <!-- Break Screen -->
+    <string name="break_screen_title">Mindful Break</string>
+    <string name="break_completed_title">Mind Reset Complete</string>
+    <string name="break_completed_msg">You paused the dopamine loop. Return to your day with intention.</string>
+    <string name="btn_return">Return</string>
+    <string name="tab_2m_breathing">2m Breathing</string>
+    <string name="tab_5m_reset">5m Reset</string>
+    <string name="tab_10m_walk">10m Walk</string>
+    <string name="inhale_prompt">Inhale deeply…</string>
+    <string name="exhale_prompt">Exhale gently…</string>
+    <string name="press_start_prompt">Press start to begin mindful breathing.</string>
+    <string name="btn_start_exercise">Start Exercise</string>
+    <string name="btn_pause_exercise">Pause</string>
+
+    <!-- Insights Screen -->
+    <string name="insights_title">Insights &amp; Analytics</string>
+    <string name="insights_subtitle">Transparent metrics computed locally on your device.</string>
+    <string name="chart_reclaimed_time">WEEKLY TIME RECLAIMED</string>
+    <string name="stat_total_screen_time">Total Screen Time</string>
+    <string name="stat_monitored_apps">Monitored Apps</string>
+    <string name="top_apps_title">Most Used Applications Today</string>
+    <string name="milestones_title">Habit Milestones</string>
+    <string name="badge_first_focus">First Focus Session</string>
+    <string name="badge_first_focus_desc">Completed at least one 15+ minute deep focus block.</string>
+    <string name="badge_pause_pioneer">Intentional Pause Pioneer</string>
+    <string name="badge_pause_pioneer_desc">Paused and reflected on 5 doom-scrolling temptations.</string>
+    <string name="badge_week_balance">7-Day Digital Balance</string>
+    <string name="badge_week_balance_desc">Stayed within configured daily limits for 7 consecutive days.</string>
+
+    <!-- Profile & Settings Screen -->
+    <string name="profile_title">Profile &amp; Settings</string>
+    <string name="profile_subtitle">Control your digital wellbeing environment.</string>
+    <string name="intensity_title">Intervention Intensity</string>
+    <string name="intensity_subtitle">Select how strictly StopScroll should pause you.</string>
+    <string name="intensity_gentle_title">Gentle Reminder</string>
+    <string name="intensity_gentle_desc">Briefly shows an alert banner without locking.</string>
+    <string name="intensity_pause_title">Intentional Pause</string>
+    <string name="intensity_pause_desc">Shows a 10s breathing screen before allowing access.</string>
+    <string name="intensity_strict_title">Strict Blocking</string>
+    <string name="intensity_strict_desc">Completely restricts access once daily limit is exceeded.</string>
+    <string name="permissions_section_title">System Permissions</string>
+    <string name="perm_usage_access">Usage Access</string>
+    <string name="perm_accessibility">Accessibility Service</string>
+    <string name="perm_status_active">Active</string>
+    <string name="perm_action_fix">Fix</string>
+    <string name="notifications_title">Daily Mindful Reminders</string>
+    <string name="notifications_subtitle">Evening reflection &amp; focus goal nudges</string>
+    <string name="privacy_title">100% Offline &amp; Private</string>
+    <string name="privacy_desc">Zero account needed. No trackers. All your habits stay strictly on your device.</string>
+    <string name="btn_clear_data">Clear All Local Data &amp; Reset</string>
+    <string name="dialog_clear_title">Reset all data?</string>
+    <string name="dialog_clear_msg">This will delete all saved app limits, focus records, and return you to the onboarding flow.</string>
+    <string name="btn_delete_everything">Delete Everything</string>
+
+    <!-- Onboarding Flow -->
+    <string name="onboarding_welcome_desc">An intentional digital wellbeing companion that pauses compulsive scrolling before hours disappear.</string>
+    <string name="onboarding_habits_title">Mindless scrolling happens on autopilot.</string>
+    <string name="onboarding_habits_desc">Opening apps without a conscious reason is an engineered loop. StopScroll introduces an intentional pause when you need it most.</string>
+    <string name="onboarding_habits_card_title">Intentionality over Restriction</string>
+    <string name="onboarding_habits_card_desc">Take back 2+ hours daily simply by pausing for 5 seconds.</string>
+    <string name="onboarding_apps_title">Select Distracting Apps</string>
+    <string name="onboarding_apps_subtitle">Pick the apps you find yourself opening repeatedly.</string>
+    <string name="onboarding_perm_title">Permissions</string>
+    <string name="onboarding_perm_desc">StopScroll is 100% offline and privacy-first. We need these permissions solely to detect distracting apps on your device.</string>
+    <string name="onboarding_perm_usage_desc">Allows StopScroll to measure how much time you spend in monitored apps.</string>
+    <string name="onboarding_perm_access_desc">Enables instant detection when an app opens to show your intentional pause screen.</string>
+    <string name="onboarding_goals_title">Set Your Intentions</string>
+    <string name="onboarding_goals_desc">Configure your baseline daily targets. You can modify these anytime in settings.</string>
+    <string name="onboarding_daily_limit_title">Daily Social Media Limit</string>
+    <string name="onboarding_focus_duration_title">Preferred Focus Session</string>
+    <string name="onboarding_ready_title">You\'re All Set!</string>
+    <string name="onboarding_ready_desc">StopScroll is active in the background. Mindful habit building starts now.</string>
+    <string name="btn_get_started">Get Started</string>
+    <string name="btn_continue">Continue</string>
+    <string name="btn_enter_app">Enter StopScroll</string>
+</resources>

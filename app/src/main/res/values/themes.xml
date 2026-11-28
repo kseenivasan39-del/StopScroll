@@ -1,0 +1,19 @@
+<resources>
+    <style name="Theme.StopScroll" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#08070E</item>
+        <item name="android:statusBarColor">#08070E</item>
+        <item name="android:navigationBarColor">#08070E</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowSplashScreenBackground">#08070E</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+    </style>
+
+    <style name="Theme.StopScroll.Intervention" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#08070E</item>
+        <item name="android:statusBarColor">#08070E</item>
+        <item name="android:navigationBarColor">#08070E</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:showWhenLocked">true</item>
+        <item name="android:turnScreenOn">true</item>
+    </style>
+</resources>

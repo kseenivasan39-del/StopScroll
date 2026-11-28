@@ -1,0 +1,149 @@
+<resources>
+    <string name="app_name">StopScroll</string>
+    <string name="tagline">Przełam pętlę. Odzyskaj swój czas.</string>
+    <string name="accessibility_service_description">StopScroll używa tej usługi do wykrywania momentu otwarcia rozpraszających aplikacji i wyświetlania ekranu pauzy, pomagając przełamać nawyk bezmyślnego przewijania. StopScroll nigdy nie czyta wpisywanego tekstu, prywatnych wiadomości ani zawartości ekranu.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Główna</string>
+    <string name="nav_apps">Aplikacje</string>
+    <string name="nav_focus">Skupienie</string>
+    <string name="nav_insights">Statystyki</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Dzień dobry</string>
+    <string name="greeting_afternoon">Dobre popołudnie</string>
+    <string name="greeting_evening">Dobry wieczór</string>
+    <string name="greeting_night">Czas na odpoczynek</string>
+    <string name="reclaim_focus_title">Odzyskaj skupienie</string>
+
+    <!-- Home Dashboard -->
+    <string name="monitored_social_usage">KONTROLOWANY CZAS W SOCIAL MEDIACH</string>
+    <string name="target_label">Cel: %1$dm</string>
+    <string name="remaining_today">%1$s pozostało na dziś</string>
+    <string name="metric_app_opens">Otwarcia aplikacji</string>
+    <string name="metric_time_saved">Zaoszczędzony czas</string>
+    <string name="metric_interventions">Interwencje</string>
+    <string name="metric_focus_streak">Seria skupienia</string>
+    <string name="days_unit">%1$d dni</string>
+    <string name="btn_start_focus">Rozpocznij głębokie skupienie</string>
+    <string name="btn_focus_in_progress">Trwa sesja skupienia</string>
+    <string name="monitored_apps_title">Monitorowane aplikacje</string>
+    <string name="manage_label">Zarządzaj</string>
+    <string name="no_apps_selected">Brak wybranych aplikacji rozpraszających.</string>
+    <string name="select_apps_button">Wybierz aplikacje do kontroli</string>
+    <string name="daily_limit_format">Dzienny limit: %1$dm</string>
+
+    <!-- Intervention Screen -->
+    <string name="intervention_pause_title">Zatrzymaj się na chwilę.</string>
+    <string name="intervention_purpose_question">Czy otworzyłeś aplikację %1$s w konkretnym celu?</string>
+    <string name="stat_today_usage">Dzisiejsze użycie</string>
+    <string name="stat_daily_limit">Dzienny limit</string>
+    <string name="action_take_me_back">Wróć</string>
+    <string name="action_start_focus_session">Rozpocznij sesję skupienia</string>
+    <string name="action_intentional_countdown">Wchodzę świadomie (%1$d)</string>
+    <string name="action_intentional_ready">Wchodzę świadomie</string>
+
+    <!-- Apps Screen -->
+    <string name="apps_screen_title">Zarządzanie aplikacjami</string>
+    <string name="apps_screen_subtitle">Ustaw dzienne limity i monitoruj aplikacje skłaniające do scrollowania.</string>
+    <string name="search_apps_hint">Szukaj zainstalowanych aplikacji…</string>
+    <string name="filter_monitored_only">Tylko monitorowane</string>
+    <string name="edit_label">Edytuj</string>
+    <string name="dialog_set_limit_title">Ustaw limit dzienny: %1$s</string>
+    <string name="minutes_per_day">%1$d minut dziennie</string>
+    <string name="btn_save">Zapisz</string>
+    <string name="btn_cancel">Anuluj</string>
+
+    <!-- Focus Screen -->
+    <string name="focus_screen_title">Stoper głębokiego skupienia</string>
+    <string name="focus_screen_subtitle">Świadome sesje pracy z wyciszonymi powiadomieniami i blokadami.</string>
+    <string name="session_active">SESJA AKTYWNA</string>
+    <string name="ready_to_focus">GOTOWY NA SKUPIENIE</string>
+    <string name="btn_end_focus">Zakończ sesję skupienia</string>
+    <string name="btn_begin_focus">Rozpocznij sesję</string>
+    <string name="mindful_break_card_title">Zrób przerwę na oddech</string>
+    <string name="mindful_break_card_subtitle">2-minutowe ćwiczenie oddechowe i reset umysłu</string>
+    <string name="focus_history_title">Historia sesji</string>
+    <string name="focus_total_format">Łącznie: %1$dm</string>
+    <string name="no_focus_sessions">Brak zarejestrowanych sesji skupienia. Rozpocznij pierwszą powyżej!</string>
+    <string name="dialog_end_focus_title">Zakończyć sesję wcześniej?</string>
+    <string name="dialog_end_focus_msg">Wcześniejsze zakończenie sesji zapisze dotychczasowy postęp.</string>
+    <string name="btn_keep_focusing">Kontynuuj skupienie</string>
+
+    <!-- Break Screen -->
+    <string name="break_screen_title">Świadoma przerwa</string>
+    <string name="break_completed_title">Reset umysłu ukończony</string>
+    <string name="break_completed_msg">Zatrzymałeś pętlę dopaminową. Wróć do swoich zadań ze spokojem.</string>
+    <string name="btn_return">Powrót</string>
+    <string name="tab_2m_breathing">2m Oddech</string>
+    <string name="tab_5m_reset">5m Reset</string>
+    <string name="tab_10m_walk">10m Spacer</string>
+    <string name="inhale_prompt">Wdychaj głęboko…</string>
+    <string name="exhale_prompt">Wypuszczaj powoli powietrze…</string>
+    <string name="press_start_prompt">Naciśnij start, aby rozpocząć ćwiczenie oddechowe.</string>
+    <string name="btn_start_exercise">Rozpocznij ćwiczenie</string>
+    <string name="btn_pause_exercise">Wstrzymaj</string>
+
+    <!-- Insights Screen -->
+    <string name="insights_title">Statystyki i analityka</string>
+    <string name="insights_subtitle">Przejrzyste wskaźniki przetwarzane w 100% lokalnie na Twoim urządzeniu.</string>
+    <string name="chart_reclaimed_time">ZAOSZCZĘDZONY CZAS W TYGODNIU</string>
+    <string name="stat_total_screen_time">Całkowity czas przed ekranem</string>
+    <string name="stat_monitored_apps">Monitorowane aplikacje</string>
+    <string name="top_apps_title">Najczęściej używane dzisiaj</string>
+    <string name="milestones_title">Osiągnięcia i nawyki</string>
+    <string name="badge_first_focus">Pierwsza sesja skupienia</string>
+    <string name="badge_first_focus_desc">Ukończono co najmniej 15-minutowy blok pełnego skupienia.</string>
+    <string name="badge_pause_pioneer">Pionier świadomej pauzy</string>
+    <string name="badge_pause_pioneer_desc">Zatrzymałeś się i zrezygnowałeś z 5 pokus bezmyślnego scrollowania.</string>
+    <string name="badge_week_balance">7 dni cyfrowej równowagi</string>
+    <string name="badge_week_balance_desc">Utrzymanie się w zaplanowanych limitach przez 7 kolejnych dni.</string>
+
+    <!-- Profile & Settings Screen -->
+    <string name="profile_title">Profil i ustawienia</string>
+    <string name="profile_subtitle">Dostosuj swoje środowisko cyfrowego dobrostanu.</string>
+    <string name="intensity_title">Siła interwencji</string>
+    <string name="intensity_subtitle">Wybierz, jak stanowczo StopScroll ma Cię zatrzymywać.</string>
+    <string name="intensity_gentle_title">Łagodne przypomnienie</string>
+    <string name="intensity_gentle_desc">Krótki komunikat bez wymuszonej blokady.</string>
+    <string name="intensity_pause_title">Świadoma pauza</string>
+    <string name="intensity_pause_desc">10-sekundowy ekran oddechu przed umożliwieniem dostępu.</string>
+    <string name="intensity_strict_title">Rygorystyczna blokada</string>
+    <string name="intensity_strict_desc">Całkowite zablokowanie dostępu po wyczerpaniu dziennego limitu.</string>
+    <string name="permissions_section_title">Uprawnienia systemowe</string>
+    <string name="perm_usage_access">Dostęp do danych o użyciu</string>
+    <string name="perm_accessibility">Usługa ułatwień dostępu</string>
+    <string name="perm_status_active">Aktywne</string>
+    <string name="perm_action_fix">Napraw</string>
+    <string name="notifications_title">Codzienne powiadomienia</string>
+    <string name="notifications_subtitle">Wieczorne podsumowania i przypomnienia o celach</string>
+    <string name="privacy_title">100% offline i pełna prywatność</string>
+    <string name="privacy_desc">Brak konta. Żadnych trackerów i chmury. Twoje nawyki zostają wyłącznie na urządzeniu.</string>
+    <string name="btn_clear_data">Wyczyść dane lokalne i zresetuj</string>
+    <string name="dialog_clear_title">Zresetować wszystkie dane?</string>
+    <string name="dialog_clear_msg">Spowoduje to usunięcie wszystkich zapisanych limitów, historii sesji i powrót do ekranu początkowego.</string>
+    <string name="btn_delete_everything">Usuń wszystko</string>
+
+    <!-- Onboarding Flow -->
+    <string name="onboarding_welcome_desc">Twój świadomy asystent cyfrowego dobrostanu, który przerywa kompulsywne scrollowanie, zanim uciekną kolejne godziny.</string>
+    <string name="onboarding_habits_title">Bezmyślne scrollowanie działa z automatu.</string>
+    <string name="onboarding_habits_desc">Otwieranie aplikacji bez konkretnego powodu to wyuczony schemat. StopScroll wprowadza świadomą pauzę w kluczowym momencie.</string>
+    <string name="onboarding_habits_card_title">Świadomość ponad zakazy</string>
+    <string name="onboarding_habits_card_desc">Zyskaj ponad 2 godziny dziennie dzięki prostemu zatrzymaniu na 5 sekund.</string>
+    <string name="onboarding_apps_title">Wybierz rozpraszające aplikacje</string>
+    <string name="onboarding_apps_subtitle">Wskaż aplikacje, które najczęściej otwierasz odruchowo.</string>
+    <string name="onboarding_perm_title">Uprawnienia</string>
+    <string name="onboarding_perm_desc">StopScroll działa całkowicie offline i dba o prywatność. Te uprawnienia są potrzebne wyłącznie do lokalnego wykrywania wybranych aplikacji.</string>
+    <string name="onboarding_perm_usage_desc">Pozwala mierzyć czas spędzony w monitorowanych aplikacjach.</string>
+    <string name="onboarding_perm_access_desc">Umożliwia natychmiastowe wykrycie momentu uruchomienia aplikacji i pokazanie ekranu pauzy.</string>
+    <string name="onboarding_goals_title">Określ swoje intencje</string>
+    <string name="onboarding_goals_desc">Ustaw podstawowe limity. Zawsze możesz je zmienić w ustawieniach.</string>
+    <string name="onboarding_daily_limit_title">Dzienny limit social mediów</string>
+    <string name="onboarding_focus_duration_title">Preferowany czas sesji skupienia</string>
+    <string name="onboarding_ready_title">Wszystko gotowe!</string>
+    <string name="onboarding_ready_desc">StopScroll czuwa w tle. Rozpoczynasz budowanie zdrowych cyfrowych nawyków.</string>
+    <string name="btn_get_started">Zacznij teraz</string>
+    <string name="btn_continue">Dalej</string>
+    <string name="btn_enter_app">Otwórz StopScroll</string>
+</resources>

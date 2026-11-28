@@ -1,0 +1,21 @@
+# Gradle & Build outputs
+.gradle/
+build/
+*/build/
+.kotlin/
+
+# Local configuration & IDE
+local.properties
+.idea/
+*.iml
+*.keystore
+*.jks
+
+# Debug screenshots, DB dumps & temp files
+screen_*.png
+window_dump.xml
+*.db
+*.db-shm
+*.db-wal
+*.apk
+*.aab

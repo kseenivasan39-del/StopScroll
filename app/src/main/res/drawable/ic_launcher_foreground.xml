@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#08070E"
+        android:pathData="M0,0h108v108h-108z"/>
+    <!-- Outer Cyan & Violet Aurora Ring -->
+    <path
+        android:strokeColor="#8B5CF6"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M 54,22 A 32,32 0 1,1 26,66" />
+    <path
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M 30,36 A 32,32 0 0,1 54,22" />
+    <!-- Center Pause Neon Bars -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M45,40h6v28h-6z" />
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M57,40h6v28h-6z" />
+</vector>
