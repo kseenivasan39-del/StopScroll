@@ -1,6 +1,8 @@
-# StopScroll
-
-**Break the loop. Reclaim your time.**
+<div align="center">
+  <img src="assets/logo.svg" alt="StopScroll Logo" width="120" height="120" />
+  <h1>StopScroll</h1>
+  <p><strong>Break the loop. Reclaim your time.</strong></p>
+</div>
 
 StopScroll is a 100% offline, privacy-first Android digital wellbeing & doom-scroll blocker built with Jetpack Compose and an AMOLED dark glassmorphism interface.
 
